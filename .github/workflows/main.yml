@@ -1,0 +1,11 @@
+name: Respiratory System
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start
+        run: echo "Respiratory System is ready!"
